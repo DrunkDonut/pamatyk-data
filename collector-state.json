@@ -172,18 +172,6 @@
     },
     {
       "kind": "proceedings",
-      "id": -502214,
-      "sessionId": 145,
-      "problems": [
-        {
-          "feed": "proceedings",
-          "code": "invalid_content",
-          "reason": "Agenda item: itemId: Not expected here; documentKey: Not expected here; Agenda item: itemId: Not expected here; documentKey: Not expected here; Agenda item: itemId: Not expected here; documentKey: Not expected here; Agenda item: itemId: Not expected here; documentKey: Not expected here"
-        }
-      ]
-    },
-    {
-      "kind": "proceedings",
       "id": -502117,
       "sessionId": 144,
       "problems": [
@@ -421,10 +409,72 @@
           "reason": "Agenda item: itemId: Not expected here; documentKey: Not expected here; Agenda item: itemId: Not expected here; documentKey: Not expected here; Agenda item: itemId: Not expected here; documentKey: Not expected here; Agenda item: itemId: Not expected here; documentKey: Not expected here; Agenda item: itemId: Not expected here; documentKey: Not expected here"
         }
       ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -56492,
+      "sessionId": 141,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 96/8/10, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -56954,
+      "sessionId": 141,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 90/22/9, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -56960,
+      "sessionId": 141,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 64/46/10, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -56950,
+      "sessionId": 141,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 53/44/22, results 0/0/0 (for/against/abstained)"
+        }
+      ]
     }
   ],
-  "started": {
-    "run": "51656120364/attempts/1",
-    "at": "2026-12-24T19:50:38.531Z"
-  }
+  "updates": [
+    {
+      "sessionId": 145,
+      "completeAt": "2026-12-24"
+    },
+    {
+      "sessionId": 144,
+      "completeAt": "2026-12-24"
+    },
+    {
+      "sessionId": 141,
+      "completeAt": "2026-12-24"
+    },
+    {
+      "sessionId": 143,
+      "completeAt": "2026-12-24"
+    }
+  ]
 }
