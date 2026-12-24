@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "0.1.0",
+  "files": [
+    {
+      "name": "members-10",
+      "path": "members-10.cec4ffe682ab.json",
+      "sha256": "cec4ffe682abe8d201571ad88c68e37f0150781ad5abb72ba72307b0b3c15b59",
+      "bytes": 681930
+    },
+    {
+      "name": "sittings-145",
+      "path": "sittings-145.789981864f9b.json",
+      "sha256": "789981864f9b7396c1b7b7ab1eec4616de661470e5a85592c3bffdc3eca5e087",
+      "bytes": 2803
+    }
+  ],
+  "sources": [
+    {
+      "feed": "terms",
+      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
+      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+    },
+    {
+      "feed": "sessions",
+      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
+      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+    },
+    {
+      "feed": "members",
+      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
+      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+    },
+    {
+      "feed": "sittings",
+      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
+      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+    },
+    {
+      "feed": "proceedings",
+      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
+      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+    },
+    {
+      "feed": "vote_results",
+      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
+      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+    }
+  ],
+  "heldBack": [
+    {
+      "sittingId": -502216,
+      "voteId": null,
+      "reason": "invalid_content",
+      "sessionId": 145
+    },
+    {
+      "sittingId": -502217,
+      "voteId": null,
+      "reason": "invalid_content",
+      "sessionId": 145
+    }
+  ]
+}
