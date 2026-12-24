@@ -10,41 +10,41 @@
     },
     {
       "name": "sittings-145",
-      "path": "sittings-145.4b2cf7f13ad2.json",
-      "sha256": "4b2cf7f13ad21dfe37b087a2fda38bbd17266abbce62529caaf7fa10d09be560",
-      "bytes": 150769
+      "path": "sittings-145.807c8f068b5f.json",
+      "sha256": "807c8f068b5fe8f11518a65969a80906f6b283d53d50002d6e6fee1e960f50e1",
+      "bytes": 284733
     }
   ],
   "sources": [
     {
       "feed": "terms",
-      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
-      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
+      "lastCheckedAt": "2026-12-24T14:34:09.793Z",
+      "lastSuccessAt": "2026-12-24T14:34:09.793Z"
     },
     {
       "feed": "sessions",
-      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
-      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
+      "lastCheckedAt": "2026-12-24T14:34:09.793Z",
+      "lastSuccessAt": "2026-12-24T14:34:09.793Z"
     },
     {
       "feed": "members",
-      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
-      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
+      "lastCheckedAt": "2026-12-24T14:34:09.793Z",
+      "lastSuccessAt": "2026-12-24T14:34:09.793Z"
     },
     {
       "feed": "sittings",
-      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
-      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
+      "lastCheckedAt": "2026-12-24T14:34:09.793Z",
+      "lastSuccessAt": "2026-12-24T14:34:09.793Z"
     },
     {
       "feed": "proceedings",
-      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
-      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
+      "lastCheckedAt": "2026-12-24T14:34:09.793Z",
+      "lastSuccessAt": "2026-12-24T14:34:09.793Z"
     },
     {
       "feed": "vote_results",
-      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
-      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
+      "lastCheckedAt": "2026-12-24T14:34:09.793Z",
+      "lastSuccessAt": "2026-12-24T14:34:09.793Z"
     }
   ],
   "heldBack": []
