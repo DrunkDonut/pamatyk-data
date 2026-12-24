@@ -4,61 +4,48 @@
   "files": [
     {
       "name": "members-10",
-      "path": "members-10.cec4ffe682ab.json",
-      "sha256": "cec4ffe682abe8d201571ad88c68e37f0150781ad5abb72ba72307b0b3c15b59",
+      "path": "members-10.19c4c4188a35.json",
+      "sha256": "19c4c4188a35d8fb25ec50ac2b209e0dbc3db25578c457a3743b80619b7706c1",
       "bytes": 681930
     },
     {
       "name": "sittings-145",
-      "path": "sittings-145.789981864f9b.json",
-      "sha256": "789981864f9b7396c1b7b7ab1eec4616de661470e5a85592c3bffdc3eca5e087",
-      "bytes": 2803
+      "path": "sittings-145.4b2cf7f13ad2.json",
+      "sha256": "4b2cf7f13ad21dfe37b087a2fda38bbd17266abbce62529caaf7fa10d09be560",
+      "bytes": 150769
     }
   ],
   "sources": [
     {
       "feed": "terms",
-      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
-      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
+      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
     },
     {
       "feed": "sessions",
-      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
-      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
+      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
     },
     {
       "feed": "members",
-      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
-      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
+      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
     },
     {
       "feed": "sittings",
-      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
-      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
+      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
     },
     {
       "feed": "proceedings",
-      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
-      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
+      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
     },
     {
       "feed": "vote_results",
-      "lastCheckedAt": "2026-12-24T14:00:36.127Z",
-      "lastSuccessAt": "2026-12-24T14:00:36.127Z"
+      "lastCheckedAt": "2026-12-24T14:29:24.509Z",
+      "lastSuccessAt": "2026-12-24T14:29:24.509Z"
     }
   ],
-  "heldBack": [
-    {
-      "sittingId": -502216,
-      "voteId": null,
-      "reason": "invalid_content",
-      "sessionId": 145
-    },
-    {
-      "sittingId": -502217,
-      "voteId": null,
-      "reason": "invalid_content",
-      "sessionId": 145
-    }
-  ]
+  "heldBack": []
 }
