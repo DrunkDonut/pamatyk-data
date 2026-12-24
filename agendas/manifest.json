@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "refusals": 0,
-  "failed": {},
-  "started": {
-    "run": "51673882420/attempts/1"
+  "failed": {
+    "-502169": 1,
+    "-502050": 1
   }
 }
