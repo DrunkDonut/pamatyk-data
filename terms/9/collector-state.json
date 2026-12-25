@@ -1,5 +1,5 @@
 {
-  "refusedRuns": 0,
+  "refusedRuns": 2,
   "failing": [],
   "heldBack": [
     {
@@ -88,9 +88,5 @@
       "sessionId": 131,
       "completeAt": "2026-12-25"
     }
-  ],
-  "started": {
-    "run": "51788543846/attempts/1",
-    "at": "2026-12-25T12:57:20.118Z"
-  }
+  ]
 }
