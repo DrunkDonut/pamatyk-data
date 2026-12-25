@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "0.1.0",
+  "files": [
+    {
+      "name": "members-9",
+      "path": "members-9.076b9b66cbd2.json",
+      "sha256": "076b9b66cbd2ffb4d87fb4d8f4c4aaf504fa7a8f4af9f15caa432832edff472c",
+      "bytes": 692485
+    },
+    {
+      "name": "sittings-131",
+      "path": "sittings-131.162610f6da16.json",
+      "sha256": "162610f6da161ad5c9efcf5836f3d2e0c493433c0d0135f38c506b71fb044e4a",
+      "bytes": 2058068
+    },
+    {
+      "name": "sittings-134",
+      "path": "sittings-134.90aea13794fc.json",
+      "sha256": "90aea13794fc2f80b74ea52da61545c391090d0642aa96dd4d881714c61af3b8",
+      "bytes": 65835
+    },
+    {
+      "name": "sittings-135",
+      "path": "sittings-135.f519064477f8.json",
+      "sha256": "f519064477f8e510578c23b81c9c44d19441ad9ebbc64605b2e8655fbbf7d8bd",
+      "bytes": 2643299
+    },
+    {
+      "name": "sittings-136",
+      "path": "sittings-136.8c5bb0dcf2c4.json",
+      "sha256": "8c5bb0dcf2c421e8ef0e8d0702eb8c5f4e80b182070148d743ad5d95143c8c2a",
+      "bytes": 41220
+    },
+    {
+      "name": "sittings-137",
+      "path": "sittings-137.a443829b3abe.json",
+      "sha256": "a443829b3abeb412cca3f0c2ec2f189f09c4fb6d261ab0438638f8882183fcd3",
+      "bytes": 38984
+    },
+    {
+      "name": "sittings-138",
+      "path": "sittings-138.af5930584e23.json",
+      "sha256": "af5930584e2381306ad7e47042a041c8da1ba558107dc50a50ef277dd3d934ac",
+      "bytes": 970621
+    }
+  ],
+  "sources": [
+    {
+      "feed": "terms",
+      "lastCheckedAt": "2026-12-25T10:22:35.522Z",
+      "lastSuccessAt": "2026-12-25T09:05:32.138Z"
+    },
+    {
+      "feed": "sessions",
+      "lastCheckedAt": "2026-12-25T10:22:35.522Z",
+      "lastSuccessAt": "2026-12-25T09:05:32.138Z"
+    },
+    {
+      "feed": "members",
+      "lastCheckedAt": "2026-12-25T10:22:35.522Z",
+      "lastSuccessAt": "2026-12-25T09:05:32.138Z"
+    },
+    {
+      "feed": "sittings",
+      "lastCheckedAt": "2026-12-25T10:22:35.522Z",
+      "lastSuccessAt": "2026-12-25T09:05:32.138Z"
+    },
+    {
+      "feed": "proceedings",
+      "lastCheckedAt": "2026-12-25T10:22:35.522Z",
+      "lastSuccessAt": "2026-12-25T09:05:32.138Z"
+    },
+    {
+      "feed": "vote_results",
+      "lastCheckedAt": "2026-12-25T10:22:35.522Z",
+      "lastSuccessAt": "2026-12-25T09:05:32.138Z"
+    }
+  ],
+  "heldBack": [
+    {
+      "sittingId": -501896,
+      "voteId": -51607,
+      "reason": "totals_differ",
+      "sessionId": 131
+    },
+    {
+      "sittingId": -501896,
+      "voteId": -51608,
+      "reason": "totals_differ",
+      "sessionId": 131
+    },
+    {
+      "sittingId": -501896,
+      "voteId": -51609,
+      "reason": "totals_differ",
+      "sessionId": 131
+    },
+    {
+      "sittingId": -501896,
+      "voteId": -51610,
+      "reason": "totals_differ",
+      "sessionId": 131
+    },
+    {
+      "sittingId": -501964,
+      "voteId": null,
+      "reason": "invalid_content",
+      "sessionId": 135
+    }
+  ]
+}

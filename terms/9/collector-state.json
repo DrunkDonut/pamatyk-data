@@ -1,8 +1,92 @@
 {
-  "refusedRuns": 0,
+  "refusedRuns": 2,
   "failing": [],
-  "started": {
-    "run": "51758253997/attempts/1",
-    "at": "2026-12-25T08:51:29.275Z"
-  }
+  "heldBack": [
+    {
+      "kind": "proceedings",
+      "id": -501964,
+      "sessionId": 135,
+      "problems": [
+        {
+          "feed": "proceedings",
+          "code": "invalid_content",
+          "reason": "The sitting was held, but its agenda is empty"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -51607,
+      "sessionId": 131,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 74/22/18, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -51608,
+      "sessionId": 131,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 74/22/19, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -51609,
+      "sessionId": 131,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 75/21/18, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": -51610,
+      "sessionId": 131,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 75/20/19, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    }
+  ],
+  "updates": [
+    {
+      "sessionId": 138,
+      "completeAt": "2026-12-25"
+    },
+    {
+      "sessionId": 137,
+      "completeAt": "2026-12-25"
+    },
+    {
+      "sessionId": 136,
+      "completeAt": "2026-12-25"
+    },
+    {
+      "sessionId": 135,
+      "completeAt": "2026-12-25"
+    },
+    {
+      "sessionId": 134,
+      "completeAt": "2026-12-25"
+    },
+    {
+      "sessionId": 131,
+      "completeAt": "2026-12-25"
+    }
+  ]
 }
