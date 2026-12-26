@@ -19,6 +19,8 @@ Jei šią nuorodą radote savo serverio žurnale, užklausas siuntė mūsų prog
 
 Lietuvos Respublikos Seimo kanceliarija, [www.lrs.lt](https://www.lrs.lt), licencija [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.lt).
 
+Priimti teisės aktai (`acts/`): Teisės aktų registras, per [data.gov.lt](https://data.gov.lt), licencija CC BY 4.0. Kol jo atvirų duomenų paslauga neveikia, dauguma įrašų yra iš atviros kopijos [legalize-lt](https://github.com/legalize-dev/legalize-lt), CC BY 4.0. Santraukas parašė dirbtinis intelektas pagal teisės aktų tekstus. Jos nėra oficialios ir gali būti netikslios.
+
 ---
 
 ## English
@@ -39,3 +41,5 @@ If you found this link in your server logs, the requests came from our program, 
 ### Data source
 
 Office of the Seimas of the Republic of Lithuania, [www.lrs.lt](https://www.lrs.lt), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Adopted acts (`acts/`): Register of Legal Acts, through [data.gov.lt](https://data.gov.lt), licence CC BY 4.0. While its open data service does not answer, most records are from the open copy [legalize-lt](https://github.com/legalize-dev/legalize-lt), CC BY 4.0. The summaries were written by AI from the texts of the acts. They are not official and may be inaccurate.
