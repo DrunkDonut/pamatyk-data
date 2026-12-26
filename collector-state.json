@@ -1,5 +1,5 @@
 {
-  "refusedRuns": 0,
+  "refusedRuns": 1,
   "failing": [],
   "heldBack": [
     {
@@ -146,9 +146,5 @@
         }
       ]
     }
-  ],
-  "started": {
-    "run": "51881455832/attempts/1",
-    "at": "2026-12-26T02:04:58.372Z"
-  }
+  ]
 }
