@@ -1,19 +1,7 @@
 {
-  "refusedRuns": 2,
+  "refusedRuns": 0,
   "failing": [],
   "heldBack": [
-    {
-      "kind": "proceedings",
-      "id": -501964,
-      "sessionId": 135,
-      "problems": [
-        {
-          "feed": "proceedings",
-          "code": "invalid_content",
-          "reason": "The sitting was held, but its agenda is empty"
-        }
-      ]
-    },
     {
       "kind": "vote_results",
       "id": -51607,
@@ -61,32 +49,19 @@
           "reason": "Proceedings 75/20/19, results 0/0/0 (for/against/abstained)"
         }
       ]
+    },
+    {
+      "kind": "proceedings",
+      "id": -501964,
+      "sessionId": 135,
+      "problems": [
+        {
+          "feed": "proceedings",
+          "code": "invalid_content",
+          "reason": "The sitting was held, but its agenda is empty"
+        }
+      ]
     }
   ],
-  "updates": [
-    {
-      "sessionId": 138,
-      "completeAt": "2026-12-25"
-    },
-    {
-      "sessionId": 137,
-      "completeAt": "2026-12-25"
-    },
-    {
-      "sessionId": 136,
-      "completeAt": "2026-12-25"
-    },
-    {
-      "sessionId": 135,
-      "completeAt": "2026-12-25"
-    },
-    {
-      "sessionId": 134,
-      "completeAt": "2026-12-25"
-    },
-    {
-      "sessionId": 131,
-      "completeAt": "2026-12-25"
-    }
-  ]
+  "finished": true
 }
