@@ -1,0 +1,31 @@
+{
+  "refusedRuns": 0,
+  "failing": [],
+  "heldBack": [
+    {
+      "kind": "proceedings",
+      "id": -500732,
+      "sessionId": 96,
+      "problems": [
+        {
+          "feed": "proceedings",
+          "code": "invalid_content",
+          "reason": "The sitting was held, but its agenda is empty"
+        }
+      ]
+    },
+    {
+      "kind": "proceedings",
+      "id": -500828,
+      "sessionId": 99,
+      "problems": [
+        {
+          "feed": "proceedings",
+          "code": "invalid_content",
+          "reason": "The sitting was held, but its agenda is empty"
+        }
+      ]
+    }
+  ],
+  "finished": true
+}

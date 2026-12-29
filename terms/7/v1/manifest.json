@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "0.1.0",
+  "files": [
+    {
+      "name": "members-7",
+      "path": "members-7.a8fc91be5ea7.json",
+      "sha256": "a8fc91be5ea7f7cf77b118e346763914a8127c599e8a6320925f27a75fd2de49",
+      "bytes": 728157
+    },
+    {
+      "name": "sittings-95",
+      "path": "sittings-95.4ce5db3fb328.json",
+      "sha256": "4ce5db3fb3289c16e86f51fbc667d7b54b9959903d435a4b0348b6c4966486f1",
+      "bytes": 722532
+    },
+    {
+      "name": "sittings-96",
+      "path": "sittings-96.1ef6da26d686.json",
+      "sha256": "1ef6da26d6861c824aa7227eb9c4a7fa6e9be762b418c06cab29a1301122c0b6",
+      "bytes": 2125356
+    },
+    {
+      "name": "sittings-97",
+      "path": "sittings-97.f62d37d17f9e.json",
+      "sha256": "f62d37d17f9ed7949e14f2bc63e4a229b0e52f5982783f0d0bed016b016a1b4e",
+      "bytes": 1768845
+    },
+    {
+      "name": "sittings-98",
+      "path": "sittings-98.7f01d4d6176c.json",
+      "sha256": "7f01d4d6176c2c7e50de809235b731400634f1168c8924c9a61dab7a0ce121ce",
+      "bytes": 80268
+    },
+    {
+      "name": "sittings-99",
+      "path": "sittings-99.025c4a7bfd22.json",
+      "sha256": "025c4a7bfd2214b409de7fa4d1f254c15e6b23202b9bcd4999428e3e532311b8",
+      "bytes": 1971869
+    },
+    {
+      "name": "sittings-100",
+      "path": "sittings-100.a37460416645.json",
+      "sha256": "a374604166456fb8a86041fc3c42098a02b1715d9f1e75308351c3976a50956c",
+      "bytes": 1940723
+    },
+    {
+      "name": "sittings-102",
+      "path": "sittings-102.09e6c7899e49.json",
+      "sha256": "09e6c7899e49f26fce799b1e77bcb6912600fc30b37df8580efb980e9e8d2e29",
+      "bytes": 2021241
+    },
+    {
+      "name": "sittings-103",
+      "path": "sittings-103.489295d52170.json",
+      "sha256": "489295d52170a71b038d966acd0951e146d9d7ffa2e69e5aa1ac4088a26548eb",
+      "bytes": 1887360
+    },
+    {
+      "name": "sittings-104",
+      "path": "sittings-104.47afad6dfe36.json",
+      "sha256": "47afad6dfe363678a3ffc17efd413a8527b35679993a3b05a659d32dc95095db",
+      "bytes": 11625
+    },
+    {
+      "name": "sittings-105",
+      "path": "sittings-105.f902cd5874c8.json",
+      "sha256": "f902cd5874c8b82c0b8844d6cd66e84192beb956c67fc0dd733d438525d960c5",
+      "bytes": 2823987
+    },
+    {
+      "name": "sittings-106",
+      "path": "sittings-106.9c5162c48b84.json",
+      "sha256": "9c5162c48b84eab05f31b1c77a53258806601b9f84f84bc1720bba5cb1484cad",
+      "bytes": 899426
+    }
+  ],
+  "sources": [
+    {
+      "feed": "terms",
+      "lastCheckedAt": "2026-12-24T18:02:46.842Z",
+      "lastSuccessAt": "2026-12-24T18:02:46.842Z"
+    },
+    {
+      "feed": "sessions",
+      "lastCheckedAt": "2026-12-29T00:54:30.000Z",
+      "lastSuccessAt": "2026-12-29T00:54:30.000Z"
+    },
+    {
+      "feed": "members",
+      "lastCheckedAt": "2026-12-29T00:54:30.000Z",
+      "lastSuccessAt": "2026-12-29T00:54:30.000Z"
+    },
+    {
+      "feed": "sittings",
+      "lastCheckedAt": "2026-12-29T00:54:30.000Z",
+      "lastSuccessAt": "2026-12-29T00:54:30.000Z"
+    },
+    {
+      "feed": "proceedings",
+      "lastCheckedAt": "2026-12-29T00:54:30.000Z",
+      "lastSuccessAt": "2026-12-29T00:54:30.000Z"
+    },
+    {
+      "feed": "vote_results",
+      "lastCheckedAt": "2026-12-29T00:54:30.000Z",
+      "lastSuccessAt": "2026-12-29T00:54:30.000Z"
+    }
+  ],
+  "heldBack": [
+    {
+      "sittingId": -500732,
+      "voteId": null,
+      "reason": "invalid_content",
+      "sessionId": 96
+    },
+    {
+      "sittingId": -500828,
+      "voteId": null,
+      "reason": "invalid_content",
+      "sessionId": 99
+    }
+  ]
+}
