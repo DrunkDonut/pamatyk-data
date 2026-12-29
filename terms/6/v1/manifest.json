@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "0.1.0",
+  "files": [
+    {
+      "name": "members-6",
+      "path": "members-6.310b78ea6e3b.json",
+      "sha256": "310b78ea6e3b7d44ae376e34b2a8a228a87b6dba15dab3acd8806d9786361829",
+      "bytes": 661568
+    },
+    {
+      "name": "sittings-80",
+      "path": "sittings-80.6eb9b6d4d310.json",
+      "sha256": "6eb9b6d4d31062992b5225f6f1739565fcae166618c0eff8450ff79ce5d0f797",
+      "bytes": 1228036
+    },
+    {
+      "name": "sittings-81",
+      "path": "sittings-81.ce4666d0489d.json",
+      "sha256": "ce4666d0489d230550a6a0fb35fecc10acaff42148701673329f560117f99657",
+      "bytes": 181300
+    },
+    {
+      "name": "sittings-82",
+      "path": "sittings-82.d945e5a61e0b.json",
+      "sha256": "d945e5a61e0beaa66cf63d7425a5207ad31bafc08b32aecdfc7b4610bd81a1a7",
+      "bytes": 270088
+    },
+    {
+      "name": "sittings-83",
+      "path": "sittings-83.ef93f2f564ed.json",
+      "sha256": "ef93f2f564ed4755bddf0279ff8be477e81d0dc50fe01b6dc02f7d218f6a379c",
+      "bytes": 2905903
+    },
+    {
+      "name": "sittings-84",
+      "path": "sittings-84.495ccd9483c2.json",
+      "sha256": "495ccd9483c2a17ec167aecf2720c6610a278872ecc5570dfeb0caa112f78b8b",
+      "bytes": 2416847
+    },
+    {
+      "name": "sittings-85",
+      "path": "sittings-85.8fa1202167a9.json",
+      "sha256": "8fa1202167a92fe7042361d217e0047fc5ca91b041e8bd5e2660ee2cb8f964b4",
+      "bytes": 87546
+    },
+    {
+      "name": "sittings-86",
+      "path": "sittings-86.cc3a952b5af3.json",
+      "sha256": "cc3a952b5af37500bb45fadbd59a3bc3508f90fdcfa5f75675ce11d25fd51d3f",
+      "bytes": 2720501
+    },
+    {
+      "name": "sittings-87",
+      "path": "sittings-87.bdfea54599bf.json",
+      "sha256": "bdfea54599bfffd3ab41fef7b0669aadaa642d87081adcbf5bba2b0a1911c3ae",
+      "bytes": 2199113
+    },
+    {
+      "name": "sittings-88",
+      "path": "sittings-88.bd7e2cd665e5.json",
+      "sha256": "bd7e2cd665e540f592528e04a003a4ae8301505037ce01f619b63ada925dae6d",
+      "bytes": 2205957
+    },
+    {
+      "name": "sittings-89",
+      "path": "sittings-89.8f2ff771e4a8.json",
+      "sha256": "8f2ff771e4a8aed523b410f346b1889601ec008d44fd87569bdb5a3c3d690550",
+      "bytes": 2235658
+    },
+    {
+      "name": "sittings-90",
+      "path": "sittings-90.beb95233db3f.json",
+      "sha256": "beb95233db3f4377aeb54a15a5d2d4d11b03fb6619580b9ad964d6e8bb3533c8",
+      "bytes": 90687
+    },
+    {
+      "name": "sittings-91",
+      "path": "sittings-91.faf618f758db.json",
+      "sha256": "faf618f758db12a3286fe0fef4531e14c7aa39cb199eb8dcc985484eab542c37",
+      "bytes": 32521
+    },
+    {
+      "name": "sittings-92",
+      "path": "sittings-92.34be66990ee3.json",
+      "sha256": "34be66990ee35fc175e2e0f8ffd5d0688f0c4b5fa4d931452437964032c826c4",
+      "bytes": 2246969
+    },
+    {
+      "name": "sittings-93",
+      "path": "sittings-93.e8d789871d5e.json",
+      "sha256": "e8d789871d5eec208ae4db42d89fd5a8b295be8436443fe12e6ee58ba5064fa4",
+      "bytes": 16092
+    },
+    {
+      "name": "sittings-94",
+      "path": "sittings-94.0e181ba135d8.json",
+      "sha256": "0e181ba135d8bf7a0f79893b66fdfa4af70b81ebe174d263ed81f3633cc706f1",
+      "bytes": 966155
+    }
+  ],
+  "sources": [
+    {
+      "feed": "terms",
+      "lastCheckedAt": "2026-12-24T18:02:46.842Z",
+      "lastSuccessAt": "2026-12-24T18:02:46.842Z"
+    },
+    {
+      "feed": "sessions",
+      "lastCheckedAt": "2026-12-29T06:17:37.000Z",
+      "lastSuccessAt": "2026-12-29T06:17:37.000Z"
+    },
+    {
+      "feed": "members",
+      "lastCheckedAt": "2026-12-29T06:17:37.000Z",
+      "lastSuccessAt": "2026-12-29T06:17:37.000Z"
+    },
+    {
+      "feed": "sittings",
+      "lastCheckedAt": "2026-12-29T06:17:37.000Z",
+      "lastSuccessAt": "2026-12-29T06:17:37.000Z"
+    },
+    {
+      "feed": "proceedings",
+      "lastCheckedAt": "2026-12-29T06:17:37.000Z",
+      "lastSuccessAt": "2026-12-29T06:17:37.000Z"
+    },
+    {
+      "feed": "vote_results",
+      "lastCheckedAt": "2026-12-29T06:17:37.000Z",
+      "lastSuccessAt": "2026-12-29T06:17:37.000Z"
+    }
+  ],
+  "heldBack": []
+}

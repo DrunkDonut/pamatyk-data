@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": {
     "register": "Teisės aktų registras",
-    "portal": "data.gov.lt",
+    "portal": "dataportal.gov.lt",
     "licence": "CC BY 4.0"
   },
   "copy": {
@@ -11,6 +11,250 @@
     "licence": "CC BY 4.0"
   },
   "corrected": [
+    {
+      "voteId": -6076,
+      "number": "XI-368"
+    },
+    {
+      "voteId": -6077,
+      "number": "XI-369"
+    },
+    {
+      "voteId": -7911,
+      "number": "XI-715"
+    },
+    {
+      "voteId": -8030,
+      "number": "XI-749"
+    },
+    {
+      "voteId": -8032,
+      "number": "XI-750"
+    },
+    {
+      "voteId": -8736,
+      "number": "XI-879"
+    },
+    {
+      "voteId": -14187,
+      "number": "XI-2093"
+    },
+    {
+      "voteId": -15404,
+      "number": "XII-155"
+    },
+    {
+      "voteId": -16298,
+      "number": "XII-398"
+    },
+    {
+      "voteId": -16455,
+      "number": "XII-431"
+    },
+    {
+      "voteId": -17186,
+      "number": "XII-628"
+    },
+    {
+      "voteId": -23950,
+      "number": "XII-2544"
+    },
+    {
+      "voteId": -29061,
+      "number": "XIII-1075"
+    },
+    {
+      "voteId": -29705,
+      "number": "XIII-1161"
+    },
+    {
+      "voteId": -29707,
+      "number": "XIII-1162"
+    },
+    {
+      "voteId": -29864,
+      "number": "XIII-1177"
+    },
+    {
+      "voteId": -29866,
+      "number": "XIII-1178"
+    },
+    {
+      "voteId": -29903,
+      "number": "XIII-1194"
+    },
+    {
+      "voteId": -30192,
+      "number": "XIII-1247"
+    },
+    {
+      "voteId": -30193,
+      "number": "XIII-1248"
+    },
+    {
+      "voteId": -30200,
+      "number": "XIII-1254"
+    },
+    {
+      "voteId": -30280,
+      "number": "XIII-1265"
+    },
+    {
+      "voteId": -30694,
+      "number": "XIII-1319"
+    },
+    {
+      "voteId": -30761,
+      "number": "XIII-1330"
+    },
+    {
+      "voteId": -30778,
+      "number": "XIII-1337"
+    },
+    {
+      "voteId": -30779,
+      "number": "XIII-1338"
+    },
+    {
+      "voteId": -30787,
+      "number": "XIII-1342"
+    },
+    {
+      "voteId": -30796,
+      "number": "XIII-1351"
+    },
+    {
+      "voteId": -30798,
+      "number": "XIII-1353"
+    },
+    {
+      "voteId": -30957,
+      "number": "XIII-1407"
+    },
+    {
+      "voteId": -30962,
+      "number": "XIII-1409"
+    },
+    {
+      "voteId": -31017,
+      "number": "XIII-1431"
+    },
+    {
+      "voteId": -31019,
+      "number": "XIII-1433"
+    },
+    {
+      "voteId": -31035,
+      "number": "XIII-1446"
+    },
+    {
+      "voteId": -31231,
+      "number": "XIII-1482"
+    },
+    {
+      "voteId": -31864,
+      "number": "XIII-1537"
+    },
+    {
+      "voteId": -32158,
+      "number": "XIII-1609"
+    },
+    {
+      "voteId": -32383,
+      "number": "XIII-1656"
+    },
+    {
+      "voteId": -32522,
+      "number": "XIII-1679"
+    },
+    {
+      "voteId": -32817,
+      "number": "XIII-1745"
+    },
+    {
+      "voteId": -32829,
+      "number": "XIII-1757"
+    },
+    {
+      "voteId": -33119,
+      "number": "XIII-1820"
+    },
+    {
+      "voteId": -33281,
+      "number": "XIII-1901"
+    },
+    {
+      "voteId": -33334,
+      "number": "XIII-1934"
+    },
+    {
+      "voteId": -33869,
+      "number": "XIII-2023"
+    },
+    {
+      "voteId": -33984,
+      "number": "XIII-2034"
+    },
+    {
+      "voteId": -34134,
+      "number": "XIII-2065"
+    },
+    {
+      "voteId": -34498,
+      "number": "XIII-2135"
+    },
+    {
+      "voteId": -34726,
+      "number": "XIII-2192"
+    },
+    {
+      "voteId": -34727,
+      "number": "XIII-2193"
+    },
+    {
+      "voteId": -34737,
+      "number": "XIII-2202"
+    },
+    {
+      "voteId": -35067,
+      "number": "XIII-2278"
+    },
+    {
+      "voteId": -35309,
+      "number": "XIII-2384"
+    },
+    {
+      "voteId": -35316,
+      "number": "XIII-2386"
+    },
+    {
+      "voteId": -35846,
+      "number": "XIII-2467"
+    },
+    {
+      "voteId": -36591,
+      "number": "XIII-2577"
+    },
+    {
+      "voteId": -36716,
+      "number": "XIII-2604"
+    },
+    {
+      "voteId": -36825,
+      "number": "XIII-2642"
+    },
+    {
+      "voteId": -37077,
+      "number": "XIII-2703"
+    },
+    {
+      "voteId": -37564,
+      "number": "XIII-2828"
+    },
+    {
+      "voteId": -38006,
+      "number": "XIII-2904"
+    },
     {
       "voteId": -38286,
       "number": "XIII-2977"
@@ -30,6 +274,26 @@
     {
       "voteId": -40045,
       "number": "XIII-3387"
+    },
+    {
+      "voteId": -40242,
+      "number": "XIV-32"
+    },
+    {
+      "voteId": -40243,
+      "number": "XIV-33"
+    },
+    {
+      "voteId": -40775,
+      "number": "XIV-140"
+    },
+    {
+      "voteId": -42772,
+      "number": "XIV-382"
+    },
+    {
+      "voteId": -44331,
+      "number": "XIV-710"
     },
     {
       "voteId": -46634,
@@ -149,15 +413,15 @@
     },
     {
       "day": "2025-01-14",
-      "path": "2025-01-14.b0096bd194e7.json",
-      "sha256": "b0096bd194e7026cc39fbae380257f29d7e8a682c13750954d11395d6db80dc2",
-      "bytes": 27188
+      "path": "2025-01-14.a78b96a31044.json",
+      "sha256": "a78b96a31044afa12d3adfb792a76d159bfc31dfb12cc7ab491cea4959cdffaa",
+      "bytes": 27174
     },
     {
       "day": "2025-03-10",
-      "path": "2025-03-10.8732f8bd086a.json",
-      "sha256": "8732f8bd086ac48c0439a91eba1b186b0e9712bb1dd77de8e6aaf87eecf86fbc",
-      "bytes": 1484
+      "path": "2025-03-10.69e2e94c8b27.json",
+      "sha256": "69e2e94c8b274f777ddd4a31e1843167a8effa49808991e3fb2c567a0087fb75",
+      "bytes": 1580
     },
     {
       "day": "2025-03-13",
@@ -341,9 +605,9 @@
     },
     {
       "day": "2025-09-18",
-      "path": "2025-09-18.8a8f81ac85c7.json",
-      "sha256": "8a8f81ac85c7ef8a7d9ac70d53e91dd9e1b70d507f6d57867ae82ad19e5d6df9",
-      "bytes": 23936
+      "path": "2025-09-18.8d1b62a52e9d.json",
+      "sha256": "8d1b62a52e9daafbedfc7af48bd1291ade548e7554a81de1043f70a3beb40060",
+      "bytes": 23922
     },
     {
       "day": "2025-09-23",
@@ -353,9 +617,9 @@
     },
     {
       "day": "2025-09-25",
-      "path": "2025-09-25.d9ea75d2573c.json",
-      "sha256": "d9ea75d2573c1465175d833b7d8fb2cf030cf3ea381286ff93f8b274d87ee43a",
-      "bytes": 29016
+      "path": "2025-09-25.1e2c35b486ee.json",
+      "sha256": "1e2c35b486eed746befbdd1dca1df5f8b020ca4f9d96213fe50227256f015d3e",
+      "bytes": 29002
     },
     {
       "day": "2025-10-07",
@@ -419,9 +683,9 @@
     },
     {
       "day": "2025-11-27",
-      "path": "2025-11-27.7b65a79a9f00.json",
-      "sha256": "7b65a79a9f008fe1a6f745ca3d0d510bba09d4b849040eb120e0a3bb1bf39d13",
-      "bytes": 78158
+      "path": "2025-11-27.7f1210d20b60.json",
+      "sha256": "7f1210d20b60ffaec7473eef7d0fd7ff239a69c2aab6fb61a93c839d4d7fdbad",
+      "bytes": 78144
     },
     {
       "day": "2025-12-09",
@@ -431,9 +695,9 @@
     },
     {
       "day": "2025-12-11",
-      "path": "2025-12-11.c89caf0cdb04.json",
-      "sha256": "c89caf0cdb042c5680d20aee2d89b92d14b35c1992d8c90c480487dc5b6ffa34",
-      "bytes": 52329
+      "path": "2025-12-11.5aa6a6e76bf1.json",
+      "sha256": "5aa6a6e76bf1926d450cff4e9c017c36c6af1f827c770283e27d0cfe04990543",
+      "bytes": 52411
     },
     {
       "day": "2025-12-16",
@@ -557,9 +821,9 @@
     },
     {
       "day": "2026-06-04",
-      "path": "2026-06-04.dcef7d0d3a6b.json",
-      "sha256": "dcef7d0d3a6b26b372876545c02b2929b15c7e47397be85d913cf5d5e64ffa9b",
-      "bytes": 20371
+      "path": "2026-06-04.f664af655f3f.json",
+      "sha256": "f664af655f3fd06c438fdb90e80dfe131abbda06672357747835bfc86d2e42d0",
+      "bytes": 20563
     },
     {
       "day": "2026-06-09",
@@ -725,21 +989,27 @@
     },
     {
       "day": "2026-12-10",
-      "path": "2026-12-10.047a2d74135a.json",
-      "sha256": "047a2d74135a422ec9e3a411f364979e9760763cb095ee0a1272fc026ec2bd57",
-      "bytes": 2191
+      "path": "2026-12-10.3a592365fab9.json",
+      "sha256": "3a592365fab96a0c19cece5b0f5025b62e99f53d7812bf6819faf921837c513a",
+      "bytes": 5729
     },
     {
       "day": "2026-12-15",
-      "path": "2026-12-15.812d471613e9.json",
-      "sha256": "812d471613e95ca41142ac2246584b71465349b48192a75dc3ae2f37335327ac",
-      "bytes": 3120
+      "path": "2026-12-15.021205d98bfa.json",
+      "sha256": "021205d98bfaf99548b0a3325c5a998fea333087075599e37662ed9daca3c4b0",
+      "bytes": 4620
     },
     {
       "day": "2026-12-17",
-      "path": "2026-12-17.088152e9995c.json",
-      "sha256": "088152e9995c0048912d310a0da0d439b89db5119321b956e698a7e00777301e",
-      "bytes": 4238
+      "path": "2026-12-17.18512ee9ad7d.json",
+      "sha256": "18512ee9ad7d415c35fd50c27f5630ef1e2193579012a65ab48bccc828a8cb9e",
+      "bytes": 7014
+    },
+    {
+      "day": "2026-12-22",
+      "path": "2026-12-22.568244aac3fd.json",
+      "sha256": "568244aac3fd6a54ba0fb835c0daeefd34cdbbc6042bd3f62626cfba901c179b",
+      "bytes": 1270
     }
   ],
   "topics": {
