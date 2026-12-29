@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "minAppVersion": "0.1.0",
+  "files": [
+    {
+      "name": "members-8",
+      "path": "members-8.d0661310b5fa.json",
+      "sha256": "d0661310b5faa36549786ba3a55fcb2aac41c2b9e20edd90263aed96870d43ab",
+      "bytes": 780648
+    },
+    {
+      "name": "sittings-107",
+      "path": "sittings-107.f535f7f273c7.json",
+      "sha256": "f535f7f273c74ea234fd135c9861d234024d7505d9a6c0d04f5281cac8a87492",
+      "bytes": 1039005
+    },
+    {
+      "name": "sittings-108",
+      "path": "sittings-108.dfa568847ef8.json",
+      "sha256": "dfa568847ef8621770effd214ae23037ce6ca38a794baf8930542410476f2b73",
+      "bytes": 63473
+    },
+    {
+      "name": "sittings-109",
+      "path": "sittings-109.9d2fd42a43e9.json",
+      "sha256": "9d2fd42a43e93ea28ac708e2ac4fe6f9e67ac22606bd74bde8132185006fc946",
+      "bytes": 2730666
+    },
+    {
+      "name": "sittings-110",
+      "path": "sittings-110.414d4f9e115d.json",
+      "sha256": "414d4f9e115dab4ef1ef2a6268be26452f00118affafc732989be7a8337e3ccf",
+      "bytes": 2469445
+    },
+    {
+      "name": "sittings-111",
+      "path": "sittings-111.b8f8d22c2b92.json",
+      "sha256": "b8f8d22c2b92c0502d46068b073db1be52de76742fb77fd50cf486244c128afe",
+      "bytes": 3259364
+    },
+    {
+      "name": "sittings-112",
+      "path": "sittings-112.d71fe732ac71.json",
+      "sha256": "d71fe732ac7156ab1abfe201b44f1bb899081067aadc878e8a573b70a571b63e",
+      "bytes": 3269266
+    },
+    {
+      "name": "sittings-113",
+      "path": "sittings-113.471a68c37427.json",
+      "sha256": "471a68c374279896795ab809b0cc57bc39d10a6be3701488510d079e9e122237",
+      "bytes": 2266483
+    },
+    {
+      "name": "sittings-114",
+      "path": "sittings-114.379b3ad62047.json",
+      "sha256": "379b3ad620470d4200d135e67d18e797edfd1cc7c896fb5574574f1c14942d04",
+      "bytes": 66870
+    },
+    {
+      "name": "sittings-115",
+      "path": "sittings-115.2b506dbb19ba.json",
+      "sha256": "2b506dbb19bade6e47a24786a78c5411a22c91742a4ef64496dbf5424c085903",
+      "bytes": 2527705
+    },
+    {
+      "name": "sittings-116",
+      "path": "sittings-116.6f42f4569efb.json",
+      "sha256": "6f42f4569efbf0c9c68929b75e7d5c32f73e65151f328ada7a0c456e6c6c10e4",
+      "bytes": 111834
+    },
+    {
+      "name": "sittings-117",
+      "path": "sittings-117.be5e0aa9cb63.json",
+      "sha256": "be5e0aa9cb6385259343855ff4cc6ad7b11e22cc64c1f6b57ab721f77a07da38",
+      "bytes": 2706087
+    },
+    {
+      "name": "sittings-118",
+      "path": "sittings-118.9e88095e65ee.json",
+      "sha256": "9e88095e65eeb6b057d320f2272e9eec6aa059f3e0fb5e0d4ed90ca1d6dbe32c",
+      "bytes": 17148
+    },
+    {
+      "name": "sittings-119",
+      "path": "sittings-119.0dcf866b8c06.json",
+      "sha256": "0dcf866b8c068223c619062dd169178d9b808f1440912ecac00fb9fcad3717d2",
+      "bytes": 925988
+    }
+  ],
+  "sources": [
+    {
+      "feed": "terms",
+      "lastCheckedAt": "2026-12-24T18:02:46.842Z",
+      "lastSuccessAt": "2026-12-24T18:02:46.842Z"
+    },
+    {
+      "feed": "sessions",
+      "lastCheckedAt": "2026-12-28T21:54:10.000Z",
+      "lastSuccessAt": "2026-12-28T21:54:10.000Z"
+    },
+    {
+      "feed": "members",
+      "lastCheckedAt": "2026-12-28T21:54:10.000Z",
+      "lastSuccessAt": "2026-12-28T21:54:10.000Z"
+    },
+    {
+      "feed": "sittings",
+      "lastCheckedAt": "2026-12-28T21:54:10.000Z",
+      "lastSuccessAt": "2026-12-28T21:54:10.000Z"
+    },
+    {
+      "feed": "proceedings",
+      "lastCheckedAt": "2026-12-28T21:54:10.000Z",
+      "lastSuccessAt": "2026-12-28T21:54:10.000Z"
+    },
+    {
+      "feed": "vote_results",
+      "lastCheckedAt": "2026-12-28T21:54:10.000Z",
+      "lastSuccessAt": "2026-12-28T21:54:10.000Z"
+    }
+  ],
+  "heldBack": [
+    {
+      "sittingId": -501388,
+      "voteId": null,
+      "reason": "invalid_content",
+      "sessionId": 113
+    }
+  ]
+}

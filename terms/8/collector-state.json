@@ -1,0 +1,19 @@
+{
+  "refusedRuns": 0,
+  "failing": [],
+  "heldBack": [
+    {
+      "kind": "proceedings",
+      "id": -501388,
+      "sessionId": 113,
+      "problems": [
+        {
+          "feed": "proceedings",
+          "code": "invalid_content",
+          "reason": "The sitting was held, but its agenda is empty"
+        }
+      ]
+    }
+  ],
+  "finished": true
+}
