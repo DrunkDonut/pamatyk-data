@@ -12,6 +12,46 @@
   },
   "corrected": [
     {
+      "voteId": -38286,
+      "number": "XIII-2977"
+    },
+    {
+      "voteId": -38408,
+      "number": "XIII-2987"
+    },
+    {
+      "voteId": -39211,
+      "number": "XIII-3187"
+    },
+    {
+      "voteId": -39948,
+      "number": "XIII-3353"
+    },
+    {
+      "voteId": -40045,
+      "number": "XIII-3387"
+    },
+    {
+      "voteId": -46634,
+      "number": "XIV-1193"
+    },
+    {
+      "voteId": -46751,
+      "number": "XIV-1273"
+    },
+    {
+      "voteId": -54091,
+      "number": "XIV-3034"
+    },
+    {
+      "voteId": -54404,
+      "number": "XIV-3149"
+    },
+    {
+      "voteId": -54407,
+      "number": "XIV-3152"
+    },
+    {
       "voteId": -54579,
       "number": "XV-30"
     },
@@ -409,9 +449,9 @@
     },
     {
       "day": "2025-12-23",
-      "path": "2025-12-23.84a672d565d3.json",
-      "sha256": "84a672d565d3c10246b7caa9388c5067720780c9e30638b551a3331ee80ae585",
-      "bytes": 79963
+      "path": "2025-12-23.ca09007b5f40.json",
+      "sha256": "ca09007b5f40c4ec6b1e5782b4487a8dee22ce8572cc86bf551200fc796905da",
+      "bytes": 80578
     },
     {
       "day": "2026-03-10",
@@ -565,9 +605,9 @@
     },
     {
       "day": "2026-07-07",
-      "path": "2026-07-07.a139a9093a6a.json",
-      "sha256": "a139a9093a6a1fdecf339cd891ca9a817a3e36ee921a42330525e6cfc0d01920",
-      "bytes": 50826
+      "path": "2026-07-07.1fadb808b9e0.json",
+      "sha256": "1fadb808b9e0e2c46bd146819fe10bb698d40d72027d921369732e3896309cef",
+      "bytes": 55996
     },
     {
       "day": "2026-07-14",

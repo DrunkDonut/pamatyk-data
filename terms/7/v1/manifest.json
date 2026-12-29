@@ -16,9 +16,9 @@
     },
     {
       "name": "sittings-96",
-      "path": "sittings-96.1ef6da26d686.json",
-      "sha256": "1ef6da26d6861c824aa7227eb9c4a7fa6e9be762b418c06cab29a1301122c0b6",
-      "bytes": 2125356
+      "path": "sittings-96.3603bfc800ab.json",
+      "sha256": "3603bfc800abde71189c4d4dc42bc352e1fadf3eb02e5cadcb20fdd51d91ca4c",
+      "bytes": 2125371
     },
     {
       "name": "sittings-97",
@@ -34,9 +34,9 @@
     },
     {
       "name": "sittings-99",
-      "path": "sittings-99.025c4a7bfd22.json",
-      "sha256": "025c4a7bfd2214b409de7fa4d1f254c15e6b23202b9bcd4999428e3e532311b8",
-      "bytes": 1971869
+      "path": "sittings-99.6bc087a907c7.json",
+      "sha256": "6bc087a907c7b6f0317b0535e3b92ef62d7a5f2974a22c97a7f24c2d5056cf95",
+      "bytes": 1971884
     },
     {
       "name": "sittings-100",
@@ -107,18 +107,5 @@
       "lastSuccessAt": "2026-12-29T00:54:30.000Z"
     }
   ],
-  "heldBack": [
-    {
-      "sittingId": -500732,
-      "voteId": null,
-      "reason": "invalid_content",
-      "sessionId": 96
-    },
-    {
-      "sittingId": -500828,
-      "voteId": null,
-      "reason": "invalid_content",
-      "sessionId": 99
-    }
-  ]
+  "heldBack": []
 }

@@ -46,9 +46,9 @@
     },
     {
       "name": "sittings-113",
-      "path": "sittings-113.471a68c37427.json",
-      "sha256": "471a68c374279896795ab809b0cc57bc39d10a6be3701488510d079e9e122237",
-      "bytes": 2266483
+      "path": "sittings-113.011830d251cb.json",
+      "sha256": "011830d251cb0ab1d70c740025b43157b36fe2021df1c857b53500c213acae88",
+      "bytes": 2266497
     },
     {
       "name": "sittings-114",
@@ -119,12 +119,5 @@
       "lastSuccessAt": "2026-12-28T21:54:10.000Z"
     }
   ],
-  "heldBack": [
-    {
-      "sittingId": -501388,
-      "voteId": null,
-      "reason": "invalid_content",
-      "sessionId": 113
-    }
-  ]
+  "heldBack": []
 }
