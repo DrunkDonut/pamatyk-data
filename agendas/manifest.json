@@ -1,11 +1,10 @@
 {
   "schemaVersion": 1,
   "refusals": 0,
-  "failed": {
-    "-502169": 4,
-    "-502050": 4
-  },
-  "started": {
-    "run": "52450083830/attempts/1"
+  "failed": {},
+  "last": {
+    "run": "52450083830/attempts/1",
+    "at": "2026-12-29T04:38:01.002Z",
+    "unanswered": 0
   }
 }
