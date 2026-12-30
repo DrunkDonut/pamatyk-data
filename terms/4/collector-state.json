@@ -1,0 +1,4039 @@
+{
+  "refusedRuns": 0,
+  "failing": [],
+  "heldBack": [
+    {
+      "kind": "vote_results",
+      "id": 5317,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 60/5/3, results 59/5/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5328,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 79/51/0, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5330,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 93/38/0, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5340,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 49/12/17, results 47/12/17 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5463,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 71/4/8, results 70/4/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5488,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 67/12/20, results 67/10/26 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5498,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 116/1/1, results 115/1/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5507,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/52/0, results 31/51/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5508,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 97/0/14, results 96/0/14 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5527,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 41/29/5, results 41/27/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5532,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 118/0/0, results 116/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5533,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 52/58/2, results 51/58/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5534,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 90/4/11, results 91/4/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5535,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 49/31/5, results 47/31/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5538,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 58/0/4, results 56/0/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5542,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 43/14/7, results 41/14/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5544,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 31/15/9, results 31/13/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5546,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 14/36/4, results 14/35/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5555,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 61/58/4, results 60/57/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5563,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/53/1, results 45/53/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5564,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 42/52/2, results 41/52/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5565,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 42/47/4, results 41/47/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5566,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 57/41/2, results 54/41/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5572,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 51/32/5, results 50/32/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5573,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 58/40/4, results 56/38/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5574,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 63/49/3, results 61/49/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5575,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 63/45/5, results 61/45/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5582,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 71/31/13, results 70/31/13 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5586,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 61/25/4, results 60/25/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5611,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/61/8, results 43/61/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5612,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 52/57/8, results 51/57/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5649,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 68/54/6, results 67/54/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5655,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 70/56/9, results 69/56/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5662,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 65/0/2, results 64/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5669,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 61/0/1, results 57/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5680,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 48/0/0, results 45/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5733,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 75/0/1, results 74/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5751,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 55/40/7, results 53/40/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5761,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/12/20, results 45/12/20 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5768,
+      "sessionId": 49,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 67/0/3, results 66/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5770,
+      "sessionId": 50,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 65/4/32, results 64/4/32 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5790,
+      "sessionId": 50,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 69/0/0, results 66/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5830,
+      "sessionId": 50,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 74/0/2, results 72/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5835,
+      "sessionId": 50,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 71/1/0, results 69/1/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5844,
+      "sessionId": 50,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 81/0/1, results 80/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5853,
+      "sessionId": 50,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 58/0/1, results 55/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5897,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 70/0/3, results 67/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5912,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 23/22/2, results 22/23/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5914,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/18/5, results 32/16/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5926,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 69/11/4, results 67/10/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5933,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 10/56/2, results 9/56/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5946,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 102/0/0, results 101/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5977,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 37/42/9, results 37/39/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5997,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 50/0/2, results 49/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5998,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 51/0/3, results 49/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 5999,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 57/0/1, results 56/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6002,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 19/42/3, results 19/41/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6006,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 53/0/1, results 52/1/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6009,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 57/15/15, results 56/14/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6013,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 38/18/15, results 37/18/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6014,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 64/1/1, results 63/1/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6036,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 27/10/7, results 26/10/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6037,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 18/18/7, results 18/17/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6040,
+      "sessionId": 51,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/18/7, results 21/17/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6107,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 62/54/8, results 61/54/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6108,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 61/58/6, results 59/58/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6113,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/24/32, results 44/23/32 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6116,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 78/4/19, results 77/4/19 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6121,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 56/14/18, results 56/13/18 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6123,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 84/4/7, results 81/3/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6124,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 54/0/0, results 53/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6135,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 69/50/5, results 64/50/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6166,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 55/53/8, results 55/49/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6175,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/21/21, results 42/21/21 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6191,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 10/53/28, results 10/52/28 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6193,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 17/57/21, results 17/56/21 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6194,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 9/62/17, results 9/61/17 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6196,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 9/52/13, results 9/51/13 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6199,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 6/58/15, results 6/57/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6200,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 10/56/10, results 10/54/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6201,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/52/6, results 28/51/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6202,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 39/45/6, results 39/43/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6204,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 9/48/11, results 9/46/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6205,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 16/40/7, results 16/39/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6206,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 4/38/11, results 4/37/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6207,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 3/34/13, results 3/32/13 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6208,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 2/42/4, results 2/40/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6221,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 74/0/0, results 68/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6225,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 72/1/2, results 71/1/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6230,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 65/0/1, results 63/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6234,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/37/8, results 31/37/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6241,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 38/0/0, results 36/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6254,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 38/7/0, results 36/7/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6261,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 77/0/3, results 76/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6263,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 49/0/0, results 48/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6290,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/20/15, results 27/20/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6339,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 62/62/6, results 62/61/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6387,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 63/0/1, results 62/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6517,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 47/52/16, results 47/51/16 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6664,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/1/1, results 45/1/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6756,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 30/1/7, results 29/1/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6759,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/1/3, results 45/1/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6767,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 13/103/10, results 13/101/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6871,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 39/21/12, results 39/20/12 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6872,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/28/8, results 28/27/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 6995,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 45/14/3, results 47/12/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7020,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 85/22/6, results 84/22/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7027,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 85/17/11, results 84/17/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7030,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 100/0/6, results 99/0/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7031,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 64/35/6, results 63/35/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7049,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 78/42/0, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7073,
+      "sessionId": 52,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 56/1/0, results 0/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7094,
+      "sessionId": 53,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 98/0/9, results 97/0/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7129,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 72/1/1, results 70/1/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7137,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 101/0/0, results 98/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7153,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 13/25/7, results 13/24/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7159,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/0/0, results 40/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7160,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 52/0/0, results 51/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7185,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 27/23/10, results 27/22/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7201,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 51/0/5, results 50/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7304,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 42/10/7, results 42/8/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7307,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 39/2/9, results 39/2/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7453,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 30/5/4, results 29/5/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7462,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 79/0/0, results 71/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7464,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 50/5/4, results 49/5/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7485,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 34/25/16, results 34/24/16 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7546,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/21/15, results 45/22/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7575,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 35/26/6, results 36/25/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7634,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 16/23/2, results 15/22/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7635,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 91/0/4, results 90/0/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7726,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 73/51/2, results 72/51/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7743,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 30/13/7, results 29/13/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7745,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/0/0, results 42/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7748,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 29/2/12, results 27/2/12 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7754,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 31/1/2, results 30/1/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7773,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 25/23/2, results 24/23/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7777,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 102/12/3, results 101/12/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7780,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 61/43/7, results 61/42/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7781,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 60/44/8, results 61/42/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7808,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 30/7/13, results 29/7/13 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7817,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 19/4/8, results 19/3/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7825,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 64/30/4, results 64/29/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7852,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 70/27/6, results 69/26/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7958,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 65/0/0, results 63/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7960,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 62/0/0, results 60/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7965,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 48/0/9, results 47/0/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7972,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 42/5/4, results 41/5/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7974,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 16/3/9, results 15/3/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 7980,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 31/8/15, results 30/8/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8007,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 48/23/2, results 47/23/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8008,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 34/1/0, results 32/1/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8014,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 9/10/16, results 9/9/16 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8016,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/0/1, results 20/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8021,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 40/0/0, results 38/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8026,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 98/0/0, results 97/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8038,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 89/6/9, results 84/6/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8057,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 13/22/5, results 12/22/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8069,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/35/11, results 21/33/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8075,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 107/0/1, results 105/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8078,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 24/26/8, results 24/25/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8086,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 48/16/2, results 47/17/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8090,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 43/30/15, results 42/30/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8093,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 61/0/5, results 56/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8106,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/6/7, results 20/6/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8120,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 29/7/11, results 28/7/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8145,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 27/8/11, results 27/7/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8190,
+      "sessionId": 54,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 54/11/7, results 53/12/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8282,
+      "sessionId": 55,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 31/6/3, results 30/6/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8283,
+      "sessionId": 55,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 25/10/4, results 24/10/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8284,
+      "sessionId": 55,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 26/7/2, results 25/7/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8285,
+      "sessionId": 55,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 23/5/1, results 22/5/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8412,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/1/8, results 44/1/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8425,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 22/6/1, results 21/6/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8459,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 58/0/0, results 57/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8467,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 34/4/14, results 33/4/14 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8476,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 77/0/0, results 76/1/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8524,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 59/29/4, results 58/29/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8530,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 70/0/12, results 67/0/12 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8543,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/1/0, results 27/1/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8557,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 90/0/0, results 87/1/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8629,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 48/3/4, results 47/3/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8639,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 57/30/11, results 57/28/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8640,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/46/14, results 27/46/14 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8643,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 47/0/2, results 46/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8682,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/10/3, results 32/9/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8707,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 12/32/8, results 11/32/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8719,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 51/1/4, results 50/1/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8722,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 22/17/9, results 22/16/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8731,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 73/0/0, results 70/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8737,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 41/3/12, results 40/3/12 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8798,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 30/1/4, results 29/1/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8803,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 56/1/6, results 55/1/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8821,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 18/6/10, results 16/6/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8826,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 19/4/10, results 18/4/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8827,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 38/12/7, results 37/12/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8842,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 37/1/7, results 36/1/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8855,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 47/0/3, results 46/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8857,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 47/0/1, results 46/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8878,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 48/0/0, results 47/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8893,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 50/0/6, results 49/0/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8897,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 24/3/6, results 22/3/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8906,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 11/20/8, results 11/19/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8908,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 7/22/10, results 7/22/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8909,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 15/25/5, results 15/24/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8910,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 13/24/5, results 13/24/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8911,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 22/17/4, results 21/17/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8912,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 22/20/2, results 21/20/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8913,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 29/19/2, results 28/19/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8914,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 36/2/12, results 35/2/12 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8923,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 35/15/7, results 34/15/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 8927,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 17/24/5, results 17/23/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9011,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 56/0/3, results 53/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9018,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 38/22/0, results 35/22/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9077,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/24/2, results 32/22/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9268,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/2/6, results 17/2/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9301,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 15/0/4, results 13/0/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9312,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 59/3/9, results 57/3/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9314,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 67/0/0, results 65/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9410,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 59/0/5, results 56/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9412,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 55/0/3, results 53/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9415,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 43/1/7, results 42/1/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9417,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 38/1/3, results 36/1/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9418,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 33/0/1, results 30/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9419,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 26/4/3, results 26/3/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9420,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/4/3, results 21/3/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9421,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/5/3, results 21/4/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9422,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 17/4/4, results 17/3/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9429,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 60/11/12, results 60/10/12 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9431,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 75/5/10, results 74/5/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9479,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 35/12/12, results 34/12/12 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9498,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 27/4/6, results 24/4/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9500,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 33/33/4, results 33/32/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9501,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 39/26/3, results 38/26/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9538,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 77/0/1, results 76/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9565,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 23/0/6, results 21/0/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9588,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 70/0/0, results 69/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9618,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/0/1, results 31/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9621,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 24/33/10, results 24/32/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9622,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 21/38/6, results 21/37/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9625,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 22/15/20, results 22/14/20 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9651,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 24/40/18, results 23/40/18 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9675,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 105/14/4, results 104/14/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9700,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 64/5/15, results 63/5/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9713,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 53/0/3, results 52/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9716,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 45/1/3, results 43/1/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9718,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 19/4/11, results 20/3/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9774,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 37/2/11, results 36/2/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9778,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 37/11/5, results 35/11/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9813,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 13/12/19, results 12/11/19 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9860,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 55/1/11, results 51/1/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9881,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/5/4, results 27/5/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9906,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 55/0/5, results 54/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9908,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 45/7/13, results 42/7/13 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 9949,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 26/5/7, results 23/5/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10012,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/7/19, results 28/6/19 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10041,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 55/26/18, results 54/26/18 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10082,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 30/0/5, results 29/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10093,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 17/24/29, results 16/24/29 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10106,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 25/18/7, results 24/18/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10107,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 50/10/10, results 50/9/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10124,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 43/0/5, results 41/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10159,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 22/6/11, results 21/6/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10165,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 45/24/1, results 45/21/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10216,
+      "sessionId": 56,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/0/0, results 42/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10269,
+      "sessionId": 59,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/12/8, results 46/11/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10299,
+      "sessionId": 59,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 92/0/8, results 91/0/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10364,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 51/10/7, results 50/10/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10375,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 63/37/7, results 64/36/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10380,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 29/1/13, results 28/1/13 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10473,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 49/12/7, results 50/11/7 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10505,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 30/17/5, results 29/17/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10715,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 67/4/11, results 66/4/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10716,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 75/0/4, results 74/0/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10722,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 27/12/15, results 27/11/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10730,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 53/15/15, results 51/15/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10768,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/7/10, results 32/7/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10774,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 64/5/13, results 63/5/14 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10797,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 7/32/2, results 6/32/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10896,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 33/0/3, results 32/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10919,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 63/2/5, results 63/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10943,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/1/2, results 43/1/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 10968,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 71/0/3, results 72/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11137,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 83/0/6, results 82/0/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11149,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 60/0/0, results 59/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11162,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 32/3/46, results 31/3/46 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11173,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 60/0/3, results 59/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11191,
+      "sessionId": 60,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 72/16/17, results 70/16/17 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11308,
+      "sessionId": 61,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 83/0/0, results 80/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11329,
+      "sessionId": 61,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 4/59/20, results 4/58/20 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11330,
+      "sessionId": 61,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 3/64/18, results 4/63/18 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11347,
+      "sessionId": 61,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 75/3/2, results 73/3/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11348,
+      "sessionId": 61,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 39/2/3, results 38/2/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11371,
+      "sessionId": 61,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/32/8, results 28/31/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11403,
+      "sessionId": 61,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 28/1/15, results 27/1/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11408,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 60/2/10, results 60/1/10 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11412,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 78/0/4, results 76/0/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11422,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 64/0/3, results 63/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11428,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 19/8/8, results 18/8/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11440,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 69/0/1, results 67/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11461,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 110/0/6, results 109/0/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11468,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 93/7/11, results 92/8/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11472,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 12/23/3, results 11/23/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11511,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 56/0/2, results 55/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11516,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 37/0/2, results 36/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11547,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 44/0/8, results 43/0/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11679,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 54/0/2, results 54/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11755,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 46/0/0, results 45/0/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11778,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 69/5/6, results 68/6/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11798,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 37/14/11, results 36/14/11 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11802,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 31/9/15, results 30/9/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 11872,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 27/5/15, results 26/5/15 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 12066,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 20/15/1, results 15/20/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 12069,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 42/0/1, results 43/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 12112,
+      "sessionId": 62,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 26/9/16, results 27/8/16 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 12419,
+      "sessionId": 63,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 71/3/27, results 70/3/27 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 12480,
+      "sessionId": 64,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 40/2/8, results 39/2/8 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 13315,
+      "sessionId": 64,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 14/13/26, results 13/13/26 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 13452,
+      "sessionId": 65,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 33/2/3, results 32/3/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 13522,
+      "sessionId": 66,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 13/3/30, results 12/3/30 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 13713,
+      "sessionId": 66,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 29/1/6, results 28/1/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 13776,
+      "sessionId": 66,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 55/0/3, results 54/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 13970,
+      "sessionId": 66,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 40/19/0, results 40/18/0 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14165,
+      "sessionId": 66,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 52/0/6, results 52/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14261,
+      "sessionId": 66,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 16/6/17, results 15/6/17 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14425,
+      "sessionId": 67,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 86/0/13, results 80/0/13 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14427,
+      "sessionId": 67,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 77/0/2, results 73/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14547,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 83/0/1, results 82/0/1 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14548,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 71/0/3, results 70/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14549,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 66/0/3, results 65/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14550,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 62/0/3, results 61/0/3 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14551,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 66/0/4, results 64/0/4 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14552,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 60/0/6, results 59/0/6 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14553,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 53/0/5, results 52/0/5 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14554,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 48/0/9, results 47/0/9 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14664,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 86/0/2, results 85/0/2 (for/against/abstained)"
+        }
+      ]
+    },
+    {
+      "kind": "vote_results",
+      "id": 14723,
+      "sessionId": 68,
+      "problems": [
+        {
+          "feed": "vote_results",
+          "code": "totals_differ",
+          "reason": "Proceedings 79/0/0, results 78/0/0 (for/against/abstained)"
+        }
+      ]
+    }
+  ],
+  "finished": true
+}

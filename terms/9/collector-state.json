@@ -49,18 +49,6 @@
           "reason": "Proceedings 75/20/19, results 0/0/0 (for/against/abstained)"
         }
       ]
-    },
-    {
-      "kind": "proceedings",
-      "id": -501964,
-      "sessionId": 135,
-      "problems": [
-        {
-          "feed": "proceedings",
-          "code": "invalid_content",
-          "reason": "The sitting was held, but its agenda is empty"
-        }
-      ]
     }
   ],
   "finished": true
