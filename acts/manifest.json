@@ -12,6 +12,134 @@
   },
   "corrected": [
     {
+      "voteId": 18417,
+      "number": "X-881"
+    },
+    {
+      "voteId": 18053,
+      "number": "X-787"
+    },
+    {
+      "voteId": 17562,
+      "number": "X-654"
+    },
+    {
+      "voteId": 17005,
+      "number": "X-526"
+    },
+    {
+      "voteId": 17004,
+      "number": "X-525"
+    },
+    {
+      "voteId": 15055,
+      "number": "X-77"
+    },
+    {
+      "voteId": 15023,
+      "number": "X-65"
+    },
+    {
+      "voteId": -144,
+      "number": "X-1276"
+    },
+    {
+      "voteId": -175,
+      "number": "X-1277"
+    },
+    {
+      "voteId": -184,
+      "number": "X-1278"
+    },
+    {
+      "voteId": -185,
+      "number": "X-1279"
+    },
+    {
+      "voteId": -192,
+      "number": "X-1280"
+    },
+    {
+      "voteId": -226,
+      "number": "X-1282"
+    },
+    {
+      "voteId": -228,
+      "number": "X-1283"
+    },
+    {
+      "voteId": -231,
+      "number": "X-1284"
+    },
+    {
+      "voteId": -234,
+      "number": "X-1285"
+    },
+    {
+      "voteId": -255,
+      "number": "X-1286"
+    },
+    {
+      "voteId": -256,
+      "number": "X-1287"
+    },
+    {
+      "voteId": -267,
+      "number": "X-1289"
+    },
+    {
+      "voteId": -287,
+      "number": "X-1290"
+    },
+    {
+      "voteId": -321,
+      "number": "X-1293"
+    },
+    {
+      "voteId": -322,
+      "number": "X-1294"
+    },
+    {
+      "voteId": -323,
+      "number": "X-1295"
+    },
+    {
+      "voteId": -370,
+      "number": "X-1296"
+    },
+    {
+      "voteId": -389,
+      "number": "X-1297"
+    },
+    {
+      "voteId": -390,
+      "number": "X-1298"
+    },
+    {
+      "voteId": -393,
+      "number": "X-1300"
+    },
+    {
+      "voteId": -410,
+      "number": "X-1302"
+    },
+    {
+      "voteId": -429,
+      "number": "X-1307"
+    },
+    {
+      "voteId": -982,
+      "number": "X-1393"
+    },
+    {
+      "voteId": -1047,
+      "number": "X-1414"
+    },
+    {
+      "voteId": -2436,
+      "number": "X-1608"
+    },
+    {
       "voteId": -6076,
       "number": "XI-368"
     },
@@ -34,6 +162,10 @@
     {
       "voteId": -8736,
       "number": "XI-879"
+    },
+    {
+      "voteId": -10306,
+      "number": "XI-1214"
     },
     {
       "voteId": -14187,
