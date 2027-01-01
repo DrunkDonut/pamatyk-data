@@ -3,11 +3,8 @@
   "refusals": 0,
   "failed": {},
   "last": {
-    "run": "52884350347/attempts/1",
-    "at": "2026-12-31T02:12:27.109Z",
+    "run": "53074902097/attempts/1",
+    "at": "2027-01-01T02:19:52.899Z",
     "unanswered": 0
-  },
-  "started": {
-    "run": "53074902097/attempts/1"
   }
 }
